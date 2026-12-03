@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#3d0a6b" />
+    <title>Cumple Fiamma · Fiebre Bieber</title>
+    <meta
+      name="description"
+      content="Te invito a mi cumpleaños con temática Justin Bieber, edición 2010. Domingo 06 de Diciembre a las 11:30 hs. ¡Confirmá asistencia!"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Cumple Fiamma · Fiebre Bieber" />
+    <meta
+      property="og:description"
+      content="Te invito a mi cumpleaños con temática Justin Bieber, edición 2010. Domingo 06 de Diciembre a las 11:30 hs. ¡Confirmá asistencia!"
+    />
+    <meta property="og:image" content="img/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cumple Fiamma · Fiebre Bieber" />
+    <meta
+      name="twitter:description"
+      content="Te invito a mi cumpleaños con temática Justin Bieber, edición 2010. Domingo 06 de Diciembre a las 11:30 hs. ¡Confirmá asistencia!"
+    />
+    <meta name="twitter:image" content="img/preview.jpg" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Grand+Hotel&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__text"
+          >☆ BIENVENIDO/A A MI CUMPLE ☆ BIEBER FEVER 2010 ☆ TRAÉ TU MEJOR LOOK ☆
+          BABY, BABY, BABY ☆</span
+        >
+        <span class="marquee__text"
+          >☆ BIENVENIDO/A A MI CUMPLE ☆ BIEBER FEVER 2010 ☆ TRAÉ TU MEJOR LOOK ☆
+          BABY, BABY, BABY ☆</span
+        >
+      </div>
+    </div>
+
+    <div class="sparkle-field" aria-hidden="true">
+      <!-- Doce estrellas decorativas -->
+      <span class="sparkle">✦</span>
+      <span class="sparkle">♥</span>
+      <span class="sparkle">✦</span>
+      <span class="sparkle">★</span>
+      <span class="sparkle">✦</span>
+      <span class="sparkle">♥</span>
+      <span class="sparkle">★</span>
+      <span class="sparkle">✦</span>
+      <span class="sparkle">♥</span>
+      <span class="sparkle">✦</span>
+      <span class="sparkle">★</span>
+      <span class="sparkle">♥</span>
+    </div>
+
+    <div class="page">
+      <div class="page__inner">
+        <header class="hero" id="inicio">
+          <p class="kicker">★ INVITACIÓN OFICIAL ★</p>
+          <div class="hero__title-wrap">
+            <h1 class="hero__title">Fiebre Bieber</h1>
+          </div>
+          <span class="sticker" aria-hidden="true">100%<br />BELIEBER</span>
+          <p class="subtitle">
+            Te invito a festejar mi cumpleaños<br />con toda la energía del 2010
+          </p>
+          <p class="intro">
+            Ponete el flequillo, agarrá tus auriculares y vení a bailar como en
+            el 2010.
+          </p>
+          <div class="player" role="group" aria-label="Reproductor de música">
+            <span class="player__label" aria-hidden="true">♫ Ahora suena:</span>
+            <button class="btn btn--small" id="play-btn" type="button">
+              ▶ Darle play
+            </button>
+            <span class="player__status" id="player-status" role="status"
+              >Elegí tu hit del 2010</span
+            >
+            <audio id="player" src="audio/cancion.mp3" preload="none"></audio>
+          </div>
+        </header>
+
+        <section class="section" id="album" aria-labelledby="album-titulo">
+          <h2 class="section__title" id="album-titulo">Mi álbum</h2>
+          <p class="section__note">Recuerdos del 2010.</p>
+          <div class="polaroids">
+            <figure class="polaroid polaroid--my-world">
+              <img
+                src="img/foto-1.jpg"
+                alt="Recuerdo del cumple"
+                decoding="async"
+              />
+              <figcaption>My World</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img
+                src="img/foto-2.jpg"
+                alt="Recuerdo del cumple"
+                decoding="async"
+              />
+              <figcaption>One Time</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img
+                src="img/foto-3.jpg"
+                alt="Recuerdo del cumple"
+                decoding="async"
+              />
+              <figcaption>Baby</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img
+                src="img/foto-4.jpg"
+                alt="Recuerdo del cumple"
+                decoding="async"
+              />
+              <figcaption>Never Say Never</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img
+                src="img/foto-5.jpg"
+                alt="Recuerdo del cumple"
+                decoding="async"
+              />
+              <figcaption>Believe</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img
+                src="img/foto-6.jpg"
+                alt="Recuerdo del cumple"
+                decoding="async"
+              />
+              <figcaption>Purpose</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section
+          class="section countdown"
+          aria-labelledby="cuenta-titulo"
+          aria-live="off"
+        >
+          <h2 class="section__title" id="cuenta-titulo">Faltan...</h2>
+          <div class="countdown__boxes" id="countdown">
+            <div class="count-box">
+              <span class="count-box__num" id="days">--</span
+              ><span class="count-box__label">Días</span>
+            </div>
+            <div class="count-box">
+              <span class="count-box__num" id="hours">--</span
+              ><span class="count-box__label">Horas</span>
+            </div>
+            <div class="count-box">
+              <span class="count-box__num" id="minutes">--</span
+              ><span class="count-box__label">Min</span>
+            </div>
+            <div class="count-box">
+              <span class="count-box__num" id="seconds">--</span
+              ><span class="count-box__label">Seg</span>
+            </div>
+          </div>
+          <p class="countdown__done" id="countdown-done" hidden>
+            ¡Llegó el día! 🎉
+          </p>
+          <p class="countdown__note" id="countdown-note" hidden>
+            La fecha del cumple está por definirse.
+          </p>
+        </section>
+
+        <section class="section" id="data" aria-labelledby="data-titulo">
+          <h2 class="section__title" id="data-titulo">La data</h2>
+          <div class="details">
+            <div class="detail">
+              <span class="detail__icon" aria-hidden="true">📅</span>
+              <p class="detail__text">
+                <strong>Cuándo:</strong>
+                <span id="fecha">Domingo 06 de Diciembre</span>
+              </p>
+            </div>
+            <div class="detail">
+              <span class="detail__icon" aria-hidden="true">⏰</span>
+              <p class="detail__text">
+                <strong>Hora:</strong> <span id="hora">11:30 hs</span>
+              </p>
+            </div>
+            <div class="detail">
+              <span class="detail__icon" aria-hidden="true">📍</span>
+              <p class="detail__text">
+                <strong>Dónde:</strong>
+                <a
+                  id="map-inline"
+                  href="https://maps.app.goo.gl/itQaKa5Fnf1F4kUm8"
+                  target="_blank"
+                  rel="noopener"
+                  >Ver ubicación en el mapa</a
+                >
+              </p>
+            </div>
+            <div class="detail">
+              <span class="detail__icon" aria-hidden="true">👕</span>
+              <p class="detail__text">
+                <strong>Dress code:</strong>
+                <span id="dressCode"
+                  >Look 2010: morado o lila, flequillo al costado y actitud de
+                  Belieber</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3 class="card__title">¡Importante!</h3>
+              <p>Traer bebidas, ensaladas y cubiertos.</p>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="section guestbook"
+          id="guestbook"
+          aria-labelledby="guestbook-titulo"
+        >
+          <h2 class="section__title" id="guestbook-titulo">¿Venís?</h2>
+          <p class="guestbook__text">
+            Confirmá por WhatsApp y hacé que este cumple sea legendario.
+          </p>
+          <div class="actions">
+            <a
+              class="btn btn--primary"
+              id="rsvp-link"
+              href="https://wa.me/5491100000000?text=%C2%A1Hola!%20Confirmo%20mi%20asistencia%20al%20cumple%20%F0%9F%8E%89"
+              >Confirmar asistencia</a
+            >
+            <a
+              class="btn btn--secondary"
+              id="map-link"
+              href="https://maps.app.goo.gl/itQaKa5Fnf1F4kUm8"
+              target="_blank"
+              rel="noopener"
+              >Ver ubicación</a
+            >
+          </div>
+          <a
+            class="text-link"
+            id="guestbook-link"
+            href="https://wa.me/5491100000000?text=%C2%A1Firmo%20tu%20guestbook!%20Bieber%20Fever%20para%20siempre%20%E2%99%A5%20%C2%A1Nos%20vemos%20en%20tu%20cumple!"
+            ></a
+          >
+        </section>
+
+        <section class="section counter" aria-labelledby="counter-titulo">
+          <h2 class="section__title section__title--small" id="counter-titulo">
+            Visitantes:
+          </h2>
+          <div
+            class="lcd"
+            id="hit-counter"
+            role="img"
+            aria-label="Cantidad de visitas: 1337"
+          >
+            <span>0</span><span>0</span><span>1</span><span>3</span
+            ><span>3</span><span>7</span>
+          </div>
+          <p class="counter__note">
+            Gracias por pasar por mi rincón del 2010 ♥
+          </p>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <p class="footer__best">Hecho con amor, Paint y mucho glitter</p>
+        <nav class="footer__nav" aria-label="Navegación del pie">
+          <a href="#inicio">Inicio</a><span aria-hidden="true">·</span
+          ><a href="#album">Álbum</a><span aria-hidden="true">·</span
+          ><a href="#data">La data</a><span aria-hidden="true">·</span
+          ><a href="#guestbook">Guestbook</a>
+        </nav>
+        <p class="footer__copy">
+          © 2010–<span id="copyright-year">2027</span> 
+        </p>
+        <p class="blink">¡Confirmá ya tu asistencia!</p>
+        <p class="footer__credit">Hecho por Guada Barrios</p>
+      </footer>
+    </div>
+
+    <div class="cursor-trail" id="cursor-trail" aria-hidden="true"></div>
+  </body>
+</html>
